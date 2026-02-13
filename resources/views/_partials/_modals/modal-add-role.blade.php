@@ -12,7 +12,8 @@
         <form id="addRoleForm" class="row g-3" onsubmit="return false">
           <div class="col-12 form-control-validation mb-3">
             <label class="form-label" for="modalRoleName">Role Name</label>
-            <input type="text" id="modalRoleName" name="modalRoleName" class="form-control" placeholder="Enter a role name" tabindex="-1" />
+            <input type="text" id="modalRoleName" name="modalRoleName" class="form-control"
+              placeholder="Enter a role name" tabindex="-1" />
           </div>
           <div class="col-12">
             <h5 class="mb-6">Role Permissions</h5>
@@ -23,7 +24,8 @@
                   <tr>
                     <td class="text-nowrap fw-medium">
                       Administrator Access
-                      <i class="icon-base ti tabler-info-circle icon-xs" data-bs-toggle="tooltip" data-bs-placement="top" title="Allows a full access to the system"></i>
+                      <i class="icon-base ti tabler-info-circle icon-xs" data-bs-toggle="tooltip"
+                        data-bs-placement="top" title="Allows a full access to the system"></i>
                     </td>
                     <td>
                       <div class="d-flex justify-content-end">
@@ -212,7 +214,8 @@
           </div>
           <div class="col-12 text-center">
             <button type="submit" class="btn btn-primary me-sm-4 me-1">Submit</button>
-            <button type="reset" class="btn btn-label-secondary" data-bs-dismiss="modal" aria-label="Close">Cancel</button>
+            <button type="reset" class="btn btn-label-secondary" data-bs-dismiss="modal"
+              aria-label="Close">Cancel</button>
           </div>
         </form>
         <!--/ Add role form -->

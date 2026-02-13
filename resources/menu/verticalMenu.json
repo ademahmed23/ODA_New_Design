@@ -136,6 +136,16 @@
           "url": "laravel/user-management",
           "name": "User Management",
           "slug": "laravel-example-user-management"
+        },
+        {
+          "url": "weekly/report",
+          "name": "Weekly Report",
+          "slug": "laravel-example-weekly-report"
+        },
+        {
+          "url": "laravel/zone17-management",
+          "name": "Membership Management",
+          "slug": "Membership Managemnt"
         }
       ]
     },
